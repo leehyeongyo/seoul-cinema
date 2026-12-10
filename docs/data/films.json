@@ -1,40 +1,40 @@
 {
- "updatedAt": "2026-12-09T04:46:51.408Z",
- "today": "2026-12-09",
+ "updatedAt": "2026-12-10T08:55:07.772Z",
+ "today": "2026-12-10",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
    "ok": true,
    "theaters": 28,
-   "showings": 1604,
-   "warning": "224건 중 58건 실패 (HTTP 502 CGV 릴레이 요청에 실패했습니다.)",
+   "showings": 1871,
+   "warning": "224건 중 36건 실패 (HTTP 502 CGV 릴레이 요청에 실패했습니다.)",
    "route": "relay"
   },
   "lotte": {
    "ok": true,
    "theaters": 22,
-   "showings": 1114,
+   "showings": 1566,
    "warning": null,
    "route": "direct"
   },
   "megabox": {
    "ok": true,
    "theaters": 16,
-   "showings": 914,
+   "showings": 1227,
    "warning": null,
    "route": "direct"
   },
   "dtryx": {
    "ok": true,
    "theaters": 7,
-   "showings": 364,
+   "showings": 302,
    "warning": null,
    "route": "relay"
   },
   "kobis": {
    "ok": true,
-   "movies": 2043,
-   "lookups": 4
+   "movies": 2044,
+   "lookups": 0
   }
  },
  "films": [
@@ -73,7 +73,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "지느러미@2026-07-22",
@@ -105,7 +105,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "스파이더맨브랜드뉴데이@2026-07-29",
@@ -148,7 +148,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "어떻게해야했을까@2026-07-29",
@@ -180,7 +180,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "오디세이@2026-08-05",
@@ -231,7 +231,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "명탐정코난하이웨이의타천사@2026-08-12",
@@ -403,7 +403,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "청년조용기신을저주하던청년시대를긋는종이되다@2026-09-11",
@@ -533,7 +533,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "어벤져스엔드게임앙코르@2026-09-23",
@@ -565,7 +565,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "타짜벨제붑의노래@2026-09-23",
@@ -699,7 +699,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -831,7 +831,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "룩백@2026-10-08",
@@ -873,7 +873,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "전자오락수호대@2026-10-14",
@@ -971,7 +971,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "구제역에서살아돌아온돼지@2026-10-21",
@@ -1038,7 +1038,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "레위기@2026-10-21",
@@ -1070,7 +1070,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "부에노스아이레스여안녕@2026-10-21",
@@ -1131,7 +1131,7 @@
     ],
     "indie": []
    },
-   "playing": true,
+   "playing": false,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
    "lastSeen": "2026-12-09"
@@ -1198,7 +1198,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "차오@2026-10-21",
@@ -1683,7 +1683,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "흐르는여정@2026-10-28",
@@ -1709,14 +1709,13 @@
     "lotte": [],
     "megabox": [],
     "indie": [
-     "아리랑시네센터",
      "에무시네마"
     ]
    },
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "프레지던트박정희@2026-10-29",
@@ -1785,7 +1784,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "낮과밤은서로에게@2026-11-04",
@@ -1823,7 +1822,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "변이@2026-11-04",
@@ -1880,7 +1879,9 @@
     "cgv": [
      "강변",
      "대학로",
-     "압구정"
+     "동대문",
+     "압구정",
+     "여의도"
     ],
     "lotte": [],
     "megabox": [
@@ -1899,7 +1900,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "욕쟁이할머니@2026-11-04",
@@ -2312,7 +2313,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "단편경쟁4제6회성북청춘불패영화제@2026-11-09",
@@ -2723,7 +2724,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "안드레아셰니에@themet@2026-11-09",
@@ -3411,6 +3412,7 @@
      "대학로",
      "신촌아트레온",
      "압구정",
+     "여의도",
      "용산아이파크몰"
     ],
     "lotte": [],
@@ -3423,7 +3425,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "스키프@2026-11-10",
@@ -3583,7 +3585,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "한국단편경쟁2@2026-11-10",
@@ -3722,7 +3724,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "거짓말4k무삭제완전판@kobis-20267589",
@@ -3755,7 +3757,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "골든보이@2026-11-11",
@@ -3953,7 +3955,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "듄@2026-11-11",
@@ -4052,7 +4054,9 @@
    },
    "theaters": {
     "cgv": [
+     "강변",
      "미아",
+     "왕십리",
      "용산아이파크몰",
      "청담씨네시티"
     ],
@@ -4080,7 +4084,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "마더메리@2026-11-11",
@@ -4174,7 +4178,7 @@
      "더숲아트시네마"
     ]
    },
-   "playing": true,
+   "playing": false,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
    "lastSeen": "2026-12-09"
@@ -4308,7 +4312,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "스트레인저무황인담@2026-11-11",
@@ -4375,7 +4379,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "울프워크스@2026-11-11",
@@ -4567,7 +4571,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "프레셔@2026-11-11",
@@ -4657,7 +4661,9 @@
    "theaters": {
     "cgv": [
      "강변",
+     "대학로",
      "신촌아트레온",
+     "압구정",
      "여의도"
     ],
     "lotte": [],
@@ -4676,7 +4682,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "후광@kobis-20259725",
@@ -4951,7 +4957,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "투어스브이알콘서트러쉬로드@2026-11-13",
@@ -5190,14 +5196,13 @@
      "군자"
     ],
     "indie": [
-     "더숲아트시네마",
      "라이카시네마"
     ]
    },
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "쳐다보지마라@2026-11-14",
@@ -5467,7 +5472,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "포르토@2026-11-15",
@@ -5554,7 +5559,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "철화의박차@2026-11-17",
@@ -5652,7 +5657,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "모두가나의아들@2026-11-18",
@@ -5814,7 +5819,7 @@
      "더숲아트시네마"
     ]
    },
-   "playing": true,
+   "playing": false,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
    "lastSeen": "2026-12-09"
@@ -5855,7 +5860,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "지젤@2026-11-18",
@@ -5985,7 +5990,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "헝거게임50번째추첨의날@kobis-20267121",
@@ -6018,19 +6023,19 @@
      "불광",
      "상봉",
      "수유",
-     "영등포타임스퀘어",
      "왕십리",
      "용산아이파크몰",
      "중계",
      "천호",
-     "청담씨네시티"
+     "청담씨네시티",
+     "홍대"
     ],
     "lotte": [
      "건대입구",
      "김포공항",
+     "노원",
      "독산",
      "수유",
-     "신림",
      "월드타워"
     ],
     "megabox": [
@@ -6054,7 +6059,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "심야근무@kobis-20266362",
@@ -6158,7 +6163,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-15",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "그도시에서가장외로운남자@2026-11-20",
@@ -6559,7 +6564,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "길의노래@2026-11-21",
@@ -7108,7 +7113,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "공무도하@kobis-20258787",
@@ -7140,7 +7145,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "눈내리는여름너에게@kobis-20266461",
@@ -7206,7 +7211,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-22",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "라이트하우스@2026-11-25",
@@ -7238,7 +7243,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "라파엘@kobis-20268219",
@@ -7294,7 +7299,6 @@
    "theaters": {
     "cgv": [
      "동대문",
-     "신촌아트레온",
      "여의도",
      "왕십리"
     ],
@@ -7310,7 +7314,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "마른잎@kobis-20268220",
@@ -7334,7 +7338,6 @@
    "theaters": {
     "cgv": [
      "강변",
-     "압구정",
      "용산아이파크몰"
     ],
     "lotte": [],
@@ -7348,7 +7351,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "미트페어런츠4@kobis-20263271",
@@ -7377,7 +7380,7 @@
     "megabox": [],
     "indie": []
    },
-   "playing": true,
+   "playing": false,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
    "lastSeen": "2026-12-09"
@@ -7449,7 +7452,6 @@
      "압구정",
      "여의도",
      "연남",
-     "왕십리",
      "용산아이파크몰",
      "중계",
      "천호",
@@ -7491,7 +7493,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "완벽한집@kobis-20257409",
@@ -7517,10 +7519,13 @@
      "강변"
     ],
     "lotte": [
-     "가양"
+     "가양",
+     "건대입구",
+     "월드타워"
     ],
     "megabox": [
      "군자",
+     "코엑스",
      "화곡"
     ],
     "indie": []
@@ -7528,7 +7533,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "이터널선샤인@2026-11-25",
@@ -7574,7 +7579,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7612,7 +7617,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "펭구와친구들얼음꽁꽁어드벤처@kobis-20268594",
@@ -7705,6 +7710,7 @@
      "구로",
      "등촌",
      "상봉",
+     "신촌아트레온",
      "영등포타임스퀘어",
      "왕십리",
      "용산아이파크몰",
@@ -7718,7 +7724,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "헥스마녀왕국@2026-11-25",
@@ -7755,7 +7761,6 @@
      "상봉",
      "성신여대입구",
      "수유",
-     "신촌아트레온",
      "압구정",
      "영등포타임스퀘어",
      "왕십리",
@@ -7763,7 +7768,8 @@
      "중계",
      "천호",
      "청담씨네시티",
-     "피카디리1958"
+     "피카디리1958",
+     "홍대"
     ],
     "lotte": [
      "가산디지털",
@@ -7787,6 +7793,7 @@
      "청량리"
     ],
     "megabox": [
+     "강남",
      "강동",
      "구의이스트폴",
      "더부티크목동현대백화점",
@@ -7807,7 +7814,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "그로테스크@kobis-20268791",
@@ -7843,7 +7850,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "돼지지옥@kobis-20268689",
@@ -7974,7 +7981,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "siff2026공고@2026-11-26",
@@ -9020,7 +9027,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "윤희에게@2026-11-28",
@@ -9052,7 +9059,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "siff2026공순이@2026-11-28",
@@ -9525,7 +9532,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "siff2026로컬시네마1@2026-11-29",
@@ -9967,7 +9974,7 @@
      "낭만극장"
     ]
    },
-   "playing": true,
+   "playing": false,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
    "lastSeen": "2026-12-09"
@@ -10292,7 +10299,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "내일의민재@kobis-20259200",
@@ -10315,16 +10322,15 @@
    },
    "theaters": {
     "cgv": [
-     "구로",
-     "연남"
+     "구로"
     ],
     "lotte": [
      "가양",
-     "용산",
      "월드타워"
     ],
     "megabox": [
      "군자",
+     "송파파크하비오",
      "화곡"
     ],
     "indie": [
@@ -10336,7 +10342,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "뉘른베르크@kobis-20267586",
@@ -10381,7 +10387,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "더피프스스텝@2026-12-02",
@@ -10417,7 +10423,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "듄파트2특별판@2026-12-02",
@@ -10453,7 +10459,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "러브와이파이궁@kobis-20268154",
@@ -10502,7 +10508,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "레이건@kobis-20268521",
@@ -10530,9 +10536,7 @@
      "불광",
      "용산아이파크몰"
     ],
-    "lotte": [
-     "에비뉴엘(명동)"
-    ],
+    "lotte": [],
     "megabox": [
      "군자"
     ],
@@ -10543,7 +10547,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "머지않아이별입니다@kobis-20264836",
@@ -10572,7 +10576,6 @@
      "등촌",
      "불광",
      "연남",
-     "왕십리",
      "천호",
      "홍대"
     ],
@@ -10604,14 +10607,12 @@
      "코엑스",
      "화곡"
     ],
-    "indie": [
-     "에무시네마"
-    ]
+    "indie": []
    },
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "미지와의조우감독판@2026-12-02",
@@ -10637,6 +10638,7 @@
     "lotte": [],
     "megabox": [
      "강남",
+     "구의이스트폴",
      "마곡",
      "목동",
      "상암월드컵경기장",
@@ -10648,7 +10650,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "미치광이피에로@2026-12-02",
@@ -10675,6 +10677,7 @@
      "대학로",
      "동대문",
      "신촌아트레온",
+     "압구정",
      "여의도",
      "영등포타임스퀘어",
      "왕십리",
@@ -10687,7 +10690,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "박쥐@2026-12-02",
@@ -10714,6 +10717,7 @@
      "대학로",
      "동대문",
      "신촌아트레온",
+     "압구정",
      "여의도",
      "영등포타임스퀘어",
      "왕십리",
@@ -10726,7 +10730,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "베헤모스@kobis-20268524",
@@ -10774,7 +10778,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "연지구디오리지널4k@2026-12-02",
@@ -10834,8 +10838,8 @@
    "theaters": {
     "cgv": [
      "강변",
-     "동대문",
      "압구정",
+     "여의도",
      "용산아이파크몰"
     ],
     "lotte": [
@@ -10855,7 +10859,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "유레카@kobis-20235822",
@@ -10889,7 +10893,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "지난해마리앙바드에서@2026-12-02",
@@ -10921,7 +10925,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "천년여우@2026-12-02",
@@ -10963,7 +10967,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-29",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "토니에드만@2026-12-02",
@@ -10989,7 +10993,7 @@
      "강변",
      "대학로",
      "동대문",
-     "신촌아트레온",
+     "압구정",
      "여의도",
      "영등포타임스퀘어",
      "왕십리",
@@ -11002,7 +11006,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "패러렐테일즈데칼로그@kobis-20268363",
@@ -11027,8 +11031,8 @@
     "cgv": [
      "강변",
      "동대문",
-     "신촌아트레온",
      "압구정",
+     "여의도",
      "용산아이파크몰"
     ],
     "lotte": [],
@@ -11044,7 +11048,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-24",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "극장판짱구는못말려기기괴괴나의요괴바캉스@kobis-20268441",
@@ -11081,6 +11085,7 @@
      "상봉",
      "성신여대입구",
      "수유",
+     "신촌아트레온",
      "압구정",
      "여의도",
      "연남",
@@ -11139,7 +11144,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -11173,8 +11178,7 @@
     "megabox": [
      "군자",
      "상암월드컵경기장",
-     "송파파크하비오",
-     "코엑스"
+     "송파파크하비오"
     ],
     "indie": [
      "더숲아트시네마"
@@ -11183,7 +11187,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "장화홍련@2026-12-03",
@@ -11215,7 +11219,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "우리맠얘하자markleestudioalbum@2026-12-04",
@@ -11305,7 +11309,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "뭉크사랑영혼그리고뱀파이어여인@2026-12-04",
@@ -11369,7 +11373,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "붉은사막@2026-12-04",
@@ -11401,7 +11405,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "블루벨벳@2026-12-04",
@@ -11433,7 +11437,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "사랑에관한짧은필름@2026-12-04",
@@ -11465,7 +11469,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-27",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "쉘부르의우산@2026-12-04",
@@ -11497,7 +11501,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "페널티킥앞에선골키퍼의불안@2026-12-04",
@@ -11529,7 +11533,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "포켓에가득찬행복@2026-12-04",
@@ -11699,7 +11703,6 @@
      "대학로",
      "동대문",
      "수유",
-     "연남",
      "용산아이파크몰",
      "청담씨네시티"
     ],
@@ -11710,7 +11713,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "명탐정코난세기말의마술사@2026-12-05",
@@ -11768,7 +11771,6 @@
      "강변",
      "대학로",
      "동대문",
-     "신촌아트레온",
      "압구정",
      "여의도",
      "용산아이파크몰"
@@ -11785,7 +11787,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "블라인드@2026-12-05",
@@ -11812,7 +11814,6 @@
      "성신여대입구",
      "신촌아트레온",
      "영등포타임스퀘어",
-     "왕십리",
      "용산아이파크몰",
      "홍대"
     ],
@@ -11823,7 +11824,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "아기상어크리스마스스페셜산타선발대회@kobis-20267848",
@@ -11871,7 +11872,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "왕과사는남자@2026-12-05",
@@ -11966,6 +11967,7 @@
      "홍대(아니메)"
     ],
     "indie": [
+     "더숲아트시네마",
      "라이카시네마",
      "에무시네마"
     ]
@@ -11973,7 +11975,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "fff2026필름게이트단편선1@2026-12-05",
@@ -12299,7 +12301,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "킹오브프리즘드라마틱프리즘1@2026-12-07",
@@ -12331,7 +12333,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "킹오브프리즘올스타즈프리즘쇼☆베스트10@2026-12-07",
@@ -12363,7 +12365,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "킹오브프리즘프라이드더히어로@2026-12-07",
@@ -12395,7 +12397,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "걸어도걸어도@2026-12-09",
@@ -12430,7 +12432,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "괴물@2026-12-09",
@@ -12465,7 +12467,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "그렇게아버지가된다@2026-12-09",
@@ -12500,7 +12502,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "극장판마법소녀마도카마기카반역의이야기@2026-12-09",
@@ -12532,7 +12534,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "내인생을망친제인오스틴@kobis-20268404",
@@ -12574,7 +12576,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "노인을위한나라는없다@2026-12-09",
@@ -12619,7 +12621,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "도시의앨리스@2026-12-09",
@@ -12645,7 +12647,6 @@
      "강변",
      "대학로",
      "동대문",
-     "신촌아트레온",
      "압구정",
      "여의도",
      "용산아이파크몰"
@@ -12659,7 +12660,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "듄파트2@2026-12-09",
@@ -12703,7 +12704,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "멀고도가까운@2026-12-09",
@@ -12729,7 +12730,6 @@
      "강변",
      "대학로",
      "동대문",
-     "신촌아트레온",
      "압구정",
      "여의도",
      "용산아이파크몰"
@@ -12741,7 +12741,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "무현두도시이야기파이널컷@2026-12-09",
@@ -12783,7 +12783,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "미션산타@kobis-20268569",
@@ -12829,7 +12829,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "블루자이언트@2026-12-09",
@@ -12878,7 +12878,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "비스트헌터배틀정글@kobis-20268150",
@@ -12945,7 +12945,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "시간의흐름속으로@2026-12-09",
@@ -12982,7 +12982,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "어느가족@2026-12-09",
@@ -13017,7 +13017,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "열정@kobis-20191585",
@@ -13058,7 +13058,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "오늘밤세계에서이사랑이사라진다해도@2026-12-09",
@@ -13149,7 +13149,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "유캔씨에브리씽@2026-12-09",
@@ -13247,7 +13247,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -13281,7 +13281,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "지드래곤인시네마@2026-12-09",
@@ -13324,7 +13324,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "청어@kobis-20268126",
@@ -13368,7 +13368,6 @@
     "megabox": [
      "구의이스트폴",
      "군자",
-     "마곡",
      "목동",
      "상봉",
      "상암월드컵경기장",
@@ -13380,7 +13379,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "클리프부스의더뻔뻔한모험@kobis-20268502",
@@ -13414,7 +13413,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "타오르는여인의초상@2026-12-09",
@@ -13451,7 +13450,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "행잉록에서의소풍디렉터스컷@kobis-20136511",
@@ -13495,7 +13494,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "환상의빛@2026-12-09",
@@ -13530,7 +13529,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "미드90@2026-12-10",
@@ -13562,7 +13561,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "세비야의이발사@themet@2026-12-10",
@@ -13587,7 +13586,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "지우러가는길@2026-12-10",
@@ -13619,7 +13618,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "카메라를멈추면안돼@2026-12-10",
@@ -13651,7 +13650,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "3개의얼굴들@2026-12-11",
@@ -13683,7 +13682,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "성메리의종@2026-12-11",
@@ -13706,7 +13705,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "텐@2026-12-11",
@@ -13738,7 +13737,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "파리텍사스@2026-12-11",
@@ -13770,7 +13769,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "thetypesofwhiskey;withhighlandpark@2026-12-11",
@@ -13793,7 +13792,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-04",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "고독의오후@2026-12-12",
@@ -13825,7 +13824,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "몽상가의나흘밤@2026-12-12",
@@ -13857,7 +13856,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "잘못된움직임@2026-12-12",
@@ -13883,7 +13882,8 @@
      "강변",
      "대학로",
      "동대문",
-     "압구정"
+     "압구정",
+     "여의도"
     ],
     "lotte": [],
     "megabox": [],
@@ -13892,7 +13892,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "초속5센티미터@2026-12-12",
@@ -13924,7 +13924,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "코렐라인@2026-12-12",
@@ -13957,7 +13957,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "패터슨@2026-12-12",
@@ -13989,7 +13989,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "해피아워@2026-12-12",
@@ -14021,7 +14021,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "thetypesofwhiskey;withmacallan@2026-12-12",
@@ -14044,7 +14044,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "6번칸@2026-12-13",
@@ -14076,7 +14076,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "8월의크리스마스@2026-12-13",
@@ -14108,7 +14108,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "너와나@2026-12-13",
@@ -14140,7 +14140,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "하나그리고둘@2026-12-13",
@@ -14172,7 +14172,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "괜찮아괜찮아괜찮아@2026-12-15",
@@ -14204,7 +14204,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-08",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "듄파트3@kobis-20262701",
@@ -14266,12 +14266,14 @@
      "수유",
      "신대방(구로디지털역)",
      "신림",
+     "에비뉴엘(명동)",
      "영등포",
      "용산",
      "월드타워",
      "은평(롯데몰)",
      "중랑",
-     "청량리"
+     "청량리",
+     "홍대입구"
     ],
     "megabox": [
      "강남",
@@ -14292,7 +14294,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -14330,7 +14332,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-07",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "밤을기다리는사람들@kobis-20268911",
@@ -14365,7 +14367,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "서쪽나라의멋쟁이@2026-12-16",
@@ -14400,7 +14402,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "어벤져스둠스데이@kobis-20250808",
@@ -14493,7 +14495,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-09"
+   "lastSeen": "2026-12-10"
   },
   {
    "id": "미망교실@kobis-20249832",
@@ -14855,6 +14857,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-11-25",
+   "lastSeen": null
+  },
+  {
+   "id": "젠플루언서@kobis-20258141",
+   "key": "젠플루언서",
+   "title": "젠플루언서",
+   "kind": "new",
+   "date": "2027-01-06",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20258141",
+    "title": "젠플루언서",
+    "titleEn": "Genfluencer",
+    "openDt": "2027-01-06",
+    "prdtYear": 2026,
+    "nation": "한국",
+    "genre": "스릴러",
+    "director": "현해리"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-10",
    "lastSeen": null
   },
   {
