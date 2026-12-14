@@ -1,40 +1,31 @@
 {
- "updatedAt": "2026-12-12T10:57:07.675Z",
- "today": "2026-12-12",
+ "updatedAt": "2026-12-14T08:59:53.006Z",
+ "today": "2026-12-14",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
-   "ok": true,
-   "theaters": 28,
-   "showings": 296,
-   "warning": "224건 중 200건 실패 (HTTP 502 CGV 릴레이 요청에 실패했습니다.)",
-   "route": "relay"
+   "ok": false,
+   "error": "fetch failed"
   },
   "lotte": {
    "ok": true,
    "theaters": 22,
-   "showings": 1380,
+   "showings": 935,
    "warning": null,
    "route": "direct"
   },
   "megabox": {
-   "ok": true,
-   "theaters": 110,
-   "showings": 6299,
-   "warning": null,
-   "route": "relay"
+   "ok": false,
+   "error": "fetch failed"
   },
   "dtryx": {
-   "ok": true,
-   "theaters": 7,
-   "showings": 235,
-   "warning": null,
-   "route": "relay"
+   "ok": false,
+   "error": "모든 조회 실패 (fetch failed)"
   },
   "kobis": {
    "ok": true,
-   "movies": 2046,
-   "lookups": 1
+   "movies": 2051,
+   "lookups": 0
   }
  },
  "films": [
@@ -187,7 +178,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "백룸익스텐디드컷@2026-08-19",
@@ -457,7 +448,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "어벤져스엔드게임앙코르@2026-09-23",
@@ -689,7 +680,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -1801,7 +1792,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "낮과밤은서로에게@2026-11-04",
@@ -4118,7 +4109,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "마더메리@2026-11-11",
@@ -4662,7 +4653,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "프레셔@2026-11-11",
@@ -5752,7 +5743,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "모두가나의아들@2026-11-18",
@@ -6140,7 +6131,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "헝거게임50번째추첨의날@kobis-20267121",
@@ -6168,7 +6159,6 @@
     "lotte": [
      "건대입구",
      "김포공항",
-     "노원",
      "독산",
      "수유",
      "월드타워"
@@ -6269,7 +6259,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "심야근무@kobis-20266362",
@@ -7792,7 +7782,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "완벽한집@kobis-20257409",
@@ -7818,9 +7808,7 @@
      "강변"
     ],
     "lotte": [
-     "가양",
-     "건대입구",
-     "월드타워"
+     "가양"
     ],
     "megabox": [
      "광명소하",
@@ -7846,7 +7834,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-14",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "이터널선샤인@2026-11-25",
@@ -7892,7 +7880,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7956,7 +7944,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "포킴스네남자의이야기@kobis-20250649",
@@ -8183,7 +8171,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "그로테스크@kobis-20268791",
@@ -10720,7 +10708,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "뉘른베르크@kobis-20267586",
@@ -11111,7 +11099,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-19",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "미지와의조우감독판@2026-12-02",
@@ -11290,7 +11278,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-25",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "연지구디오리지널4k@2026-12-02",
@@ -11374,7 +11362,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "유레카@kobis-20235822",
@@ -11784,7 +11772,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -11847,7 +11835,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-26",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "장화홍련@2026-12-03",
@@ -12615,7 +12603,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "fff2026필름게이트단편선1@2026-12-05",
@@ -13200,7 +13188,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "내인생을망친제인오스틴@kobis-20268404",
@@ -13249,7 +13237,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-01",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "노인을위한나라는없다@2026-12-09",
@@ -13294,7 +13282,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "도시의앨리스@2026-12-09",
@@ -13382,7 +13370,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "멀고도가까운@2026-12-09",
@@ -13474,7 +13462,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "미션산타@kobis-20268569",
@@ -13507,6 +13495,7 @@
      "독산",
      "수유",
      "신대방(구로디지털역)",
+     "신림",
      "영등포",
      "용산",
      "월드타워",
@@ -13522,7 +13511,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "블루자이언트@2026-12-09",
@@ -13558,36 +13547,6 @@
    "scheduledOnly": false,
    "firstSeen": "2026-12-06",
    "lastSeen": "2026-12-12"
-  },
-  {
-   "id": "비스트헌터배틀정글@kobis-20268150",
-   "key": "비스트헌터배틀정글",
-   "title": "비스트헌터: 배틀정글",
-   "kind": "new",
-   "date": "2026-12-09",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20268150",
-    "title": "비스트헌터: 배틀정글",
-    "titleEn": "THE AWAKENING",
-    "openDt": "2026-12-17",
-    "prdtYear": 2026,
-    "nation": "스페인",
-    "genre": "액션",
-    "director": ""
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-11-27",
-   "lastSeen": null
   },
   {
    "id": "사물의상태@2026-12-09",
@@ -13736,7 +13695,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "오늘밤세계에서이사랑이사라진다해도@2026-12-09",
@@ -13892,7 +13851,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "유캔씨에브리씽@2026-12-09",
@@ -14053,7 +14012,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -14239,7 +14198,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-23",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "클리프부스의더뻔뻔한모험@kobis-20268502",
@@ -15246,7 +15205,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -15563,7 +15522,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-12"
+   "lastSeen": "2026-12-14"
   },
   {
    "id": "테이크아웃@2026-12-16",
@@ -15847,6 +15806,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-01",
+   "lastSeen": null
+  },
+  {
+   "id": "겨울날들@kobis-20258188",
+   "key": "겨울날들",
+   "title": "겨울날들",
+   "kind": "new",
+   "date": "2026-12-30",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20258188",
+    "title": "겨울날들",
+    "titleEn": "Winter Days",
+    "openDt": "2026-12-30",
+    "prdtYear": 2025,
+    "nation": "한국",
+    "genre": "드라마",
+    "director": "최승우"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-14",
    "lastSeen": null
   },
   {
@@ -16180,6 +16169,66 @@
    "lastSeen": null
   },
   {
+   "id": "역분사가족@kobis-20196101",
+   "key": "역분사가족",
+   "title": "역분사 가족",
+   "kind": "re",
+   "date": "2027-01-13",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": 1984,
+   "kobis": {
+    "movieCd": "20196101",
+    "title": "역분사 가족",
+    "titleEn": "The Crazy Family",
+    "openDt": "2027-01-13",
+    "prdtYear": 1984,
+    "nation": "일본",
+    "genre": "드라마",
+    "director": "이시이 가쿠류"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-14",
+   "lastSeen": null
+  },
+  {
+   "id": "웨어울프@kobis-20269426",
+   "key": "웨어울프",
+   "title": "웨어울프",
+   "kind": "new",
+   "date": "2027-01-13",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20269426",
+    "title": "웨어울프",
+    "titleEn": "Werwulf",
+    "openDt": "2027-01-13",
+    "prdtYear": 2025,
+    "nation": "미국",
+    "genre": "공포(호러)",
+    "director": "로버트 에거스"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-14",
+   "lastSeen": null
+  },
+  {
    "id": "정가네@kobis-20215830",
    "key": "정가네",
    "title": "정가네",
@@ -16267,6 +16316,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-11",
+   "lastSeen": null
+  },
+  {
+   "id": "제로ad새로운시대@kobis-20269261",
+   "key": "제로ad새로운시대",
+   "title": "제로 A.D.: 새로운 시대",
+   "kind": "new",
+   "date": "2027-01-20",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20269261",
+    "title": "제로 A.D.: 새로운 시대",
+    "titleEn": "Zero A.D.: The Birth of Christ",
+    "openDt": "2027-01-20",
+    "prdtYear": 2026,
+    "nation": "미국",
+    "genre": "드라마",
+    "director": "알레한드로 고메즈 몬테베르드"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-14",
    "lastSeen": null
   },
   {
