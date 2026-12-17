@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-17T01:23:51.993Z",
- "today": "2026-12-17",
+ "updatedAt": "2026-12-17T23:30:40.939Z",
+ "today": "2026-12-18",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -21,7 +21,7 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2057,
+   "movies": 2058,
    "lookups": 0
   }
  },
@@ -173,44 +173,6 @@
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
    "lastSeen": "2026-12-16"
-  },
-  {
-   "id": "백룸익스텐디드컷@2026-08-19",
-   "key": "백룸익스텐디드컷",
-   "title": "백룸-익스텐디드 컷",
-   "kind": "new",
-   "date": "2026-08-19",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20266079",
-    "title": "백룸: 익스텐디드 컷",
-    "titleEn": "Backrooms",
-    "openDt": "2026-08-19",
-    "prdtYear": 2026,
-    "nation": "미국",
-    "genre": "공포(호러)",
-    "director": "케인 파슨스"
-   },
-   "theaters": {
-    "cgv": [
-     "고덕강일",
-     "미아",
-     "상봉",
-     "성신여대입구",
-     "신촌아트레온",
-     "영등포타임스퀘어",
-     "왕십리"
-    ],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": false,
-   "firstSeen": "2026-11-09",
-   "lastSeen": "2026-11-17"
   },
   {
    "id": "옵세션@2026-09-02",
@@ -16213,6 +16175,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-11-30",
+   "lastSeen": null
+  },
+  {
+   "id": "쥬만지오픈월드@kobis-20265939",
+   "key": "쥬만지오픈월드",
+   "title": "쥬만지: 오픈 월드",
+   "kind": "new",
+   "date": "2027-01-13",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20265939",
+    "title": "쥬만지: 오픈 월드",
+    "titleEn": "Jumanji: Open World",
+    "openDt": "2027-01-13",
+    "prdtYear": 2026,
+    "nation": "미국",
+    "genre": "액션",
+    "director": "제이크 캐스단"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-18",
    "lastSeen": null
   },
   {
