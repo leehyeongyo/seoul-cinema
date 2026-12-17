@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-16T09:14:06.819Z",
- "today": "2026-12-16",
+ "updatedAt": "2026-12-17T01:23:51.993Z",
+ "today": "2026-12-17",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -8,11 +8,8 @@
    "error": "fetch failed"
   },
   "lotte": {
-   "ok": true,
-   "theaters": 22,
-   "showings": 592,
-   "warning": null,
-   "route": "direct"
+   "ok": false,
+   "error": "HTTP 403"
   },
   "megabox": {
    "ok": false,
@@ -23,8 +20,9 @@
    "error": "모든 조회 실패 (fetch failed)"
   },
   "kobis": {
-   "ok": false,
-   "error": "fetch failed"
+   "ok": true,
+   "movies": 2057,
+   "lookups": 0
   }
  },
  "films": [
@@ -16008,6 +16006,36 @@
    "lastSeen": null
   },
   {
+   "id": "우리는외계인@kobis-20267708",
+   "key": "우리는외계인",
+   "title": "우리는 외계인",
+   "kind": "new",
+   "date": "2027-01-06",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20267708",
+    "title": "우리는 외계인",
+    "titleEn": "We are Aliens",
+    "openDt": "2027-01-06",
+    "prdtYear": 2026,
+    "nation": "일본",
+    "genre": "애니메이션",
+    "director": "카도와키 코헤이"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-17",
+   "lastSeen": null
+  },
+  {
    "id": "젠플루언서@kobis-20258141",
    "key": "젠플루언서",
    "title": "젠플루언서",
@@ -16248,6 +16276,36 @@
    "lastSeen": null
   },
   {
+   "id": "오리샤의후예피와뼈의아이들@kobis-20266300",
+   "key": "오리샤의후예피와뼈의아이들",
+   "title": "오리샤의 후예: 피와 뼈의 아이들",
+   "kind": "new",
+   "date": "2027-01-20",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20266300",
+    "title": "오리샤의 후예: 피와 뼈의 아이들",
+    "titleEn": "CHILDREN OF BLOOD AND BONE",
+    "openDt": "2027-01-20",
+    "prdtYear": 2026,
+    "nation": "미국",
+    "genre": "어드벤처",
+    "director": "지나 프린스-바이스우드"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-17",
+   "lastSeen": null
+  },
+  {
    "id": "제로ad새로운시대@kobis-20269261",
    "key": "제로ad새로운시대",
    "title": "제로 A.D.: 새로운 시대",
@@ -16305,6 +16363,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-09",
+   "lastSeen": null
+  },
+  {
+   "id": "바다탐험대옥토넛어보브앤비욘드똘똘뭉쳐대작전@kobis-20269678",
+   "key": "바다탐험대옥토넛어보브앤비욘드똘똘뭉쳐대작전",
+   "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+   "kind": "new",
+   "date": "2027-01-27",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20269678",
+    "title": "바다 탐험대 옥토넛 어보브 앤 비욘드 : 똘똘 뭉쳐 대작전",
+    "titleEn": "Octonauts: Above and Beyond – Season 2",
+    "openDt": "2027-01-27",
+    "prdtYear": 2026,
+    "nation": "영국",
+    "genre": "애니메이션",
+    "director": ""
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-17",
    "lastSeen": null
   }
  ]
