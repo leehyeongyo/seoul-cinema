@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-20T23:16:39.385Z",
- "today": "2026-12-21",
+ "updatedAt": "2026-12-22T02:03:41.434Z",
+ "today": "2026-12-22",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -21,7 +21,7 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2060,
+   "movies": 2061,
    "lookups": 0
   }
  },
@@ -16355,6 +16355,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-09",
+   "lastSeen": null
+  },
+  {
+   "id": "광야시대@kobis-20268388",
+   "key": "광야시대",
+   "title": "광야시대",
+   "kind": "new",
+   "date": "2027-01-27",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20268388",
+    "title": "광야시대",
+    "titleEn": "RESURRECTION",
+    "openDt": "2027-01-27",
+    "prdtYear": 2025,
+    "nation": "중국",
+    "genre": "드라마",
+    "director": "비간"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-22",
    "lastSeen": null
   },
   {
