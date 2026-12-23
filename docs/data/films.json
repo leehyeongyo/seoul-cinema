@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-22T02:03:41.434Z",
- "today": "2026-12-22",
+ "updatedAt": "2026-12-23T00:18:32.759Z",
+ "today": "2026-12-23",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -21,7 +21,7 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2061,
+   "movies": 2062,
    "lookups": 0
   }
  },
@@ -15723,6 +15723,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-09",
+   "lastSeen": null
+  },
+  {
+   "id": "로맨틱컴퓨터@kobis-20265152",
+   "key": "로맨틱컴퓨터",
+   "title": "로맨틱 컴퓨터",
+   "kind": "re",
+   "date": "2026-12-30",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": 1984,
+   "kobis": {
+    "movieCd": "20265152",
+    "title": "로맨틱 컴퓨터",
+    "titleEn": "Electric Dreams",
+    "openDt": "2026-12-30",
+    "prdtYear": 1984,
+    "nation": "미국",
+    "genre": "드라마",
+    "director": "스티브 배런"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-23",
    "lastSeen": null
   },
   {
