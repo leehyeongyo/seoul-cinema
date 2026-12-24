@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-23T00:18:32.759Z",
- "today": "2026-12-23",
+ "updatedAt": "2026-12-24T00:07:28.614Z",
+ "today": "2026-12-24",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -8,8 +8,11 @@
    "error": "fetch failed"
   },
   "lotte": {
-   "ok": false,
-   "error": "HTTP 403"
+   "ok": true,
+   "theaters": 22,
+   "showings": 687,
+   "warning": null,
+   "route": "direct"
   },
   "megabox": {
    "ok": false,
@@ -21,8 +24,8 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2062,
-   "lookups": 0
+   "movies": 2068,
+   "lookups": 1
   }
  },
  "films": [
@@ -172,7 +175,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "옵세션@2026-09-02",
@@ -506,8 +509,9 @@
      "고덕강일"
     ],
     "lotte": [
-     "건대입구",
-     "수유"
+     "김포공항",
+     "수유",
+     "신림"
     ],
     "megabox": [
      "강남",
@@ -618,7 +622,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -1725,7 +1729,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "낮과밤은서로에게@2026-11-04",
@@ -5933,16 +5937,10 @@
      "건대입구",
      "김포공항",
      "노원",
-     "도곡",
      "독산",
-     "서울대입구",
+     "수락산",
      "수유",
      "신대방(구로디지털역)",
-     "신도림",
-     "신림",
-     "에비뉴엘(명동)",
-     "영등포",
-     "용산",
      "월드타워",
      "은평(롯데몰)",
      "중랑",
@@ -6062,7 +6060,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "헝거게임50번째추첨의날@kobis-20267121",
@@ -7782,12 +7780,8 @@
     "lotte": [
      "건대입구",
      "도곡",
-     "독산",
-     "에비뉴엘(명동)",
-     "영등포",
-     "용산",
-     "월드타워",
-     "홍대입구"
+     "신림",
+     "월드타워"
     ],
     "megabox": [],
     "indie": []
@@ -7795,7 +7789,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7859,7 +7853,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "포킴스네남자의이야기@kobis-20250649",
@@ -7952,8 +7946,7 @@
      "고덕강일"
     ],
     "lotte": [
-     "강동",
-     "수유"
+     "월드타워"
     ],
     "megabox": [
      "강남",
@@ -8069,7 +8062,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "그로테스크@kobis-20268791",
@@ -11539,6 +11532,7 @@
      "건대입구",
      "김포공항",
      "노원",
+     "도곡",
      "독산",
      "서울대입구",
      "수유",
@@ -11547,12 +11541,10 @@
      "신림",
      "에비뉴엘(명동)",
      "영등포",
-     "용산",
      "월드타워",
      "은평(롯데몰)",
      "중랑",
-     "청량리",
-     "홍대입구"
+     "청량리"
     ],
     "megabox": [
      "강남",
@@ -11669,7 +11661,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -13149,14 +13141,8 @@
    "theaters": {
     "cgv": [],
     "lotte": [
-     "건대입구",
-     "김포공항",
-     "노원",
      "독산",
-     "신림",
-     "월드타워",
-     "은평(롯데몰)",
-     "청량리"
+     "월드타워"
     ],
     "megabox": [],
     "indie": []
@@ -13164,7 +13150,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "도시의앨리스@2026-12-09",
@@ -13368,7 +13354,9 @@
    "theaters": {
     "cgv": [],
     "lotte": [
-     "수유",
+     "독산",
+     "수락산",
+     "영등포",
      "용산",
      "은평(롯데몰)",
      "청량리"
@@ -13381,7 +13369,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "블루자이언트@2026-12-09",
@@ -13869,7 +13857,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -14943,6 +14931,7 @@
      "도곡",
      "독산",
      "서울대입구",
+     "수락산",
      "수유",
      "신대방(구로디지털역)",
      "신도림",
@@ -15062,7 +15051,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -15256,6 +15245,7 @@
      "도곡",
      "독산",
      "서울대입구",
+     "수락산",
      "수유",
      "신대방(구로디지털역)",
      "신도림",
@@ -15379,7 +15369,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "테이크아웃@2026-12-16",
@@ -15636,6 +15626,45 @@
    "lastSeen": "2026-12-08"
   },
   {
+   "id": "러브액츄얼리@2026-12-24",
+   "key": "러브액츄얼리",
+   "title": "러브 액츄얼리",
+   "kind": "re",
+   "date": "2026-12-24",
+   "dateSource": "schedule",
+   "approx": false,
+   "originalYear": 2003,
+   "kobis": {
+    "movieCd": "20030404",
+    "title": "러브 액츄얼리",
+    "titleEn": "Love Actually",
+    "openDt": "2003-12-05",
+    "prdtYear": 2003,
+    "nation": "미국",
+    "genre": "멜로/로맨스",
+    "director": "리차드 커티스"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [
+     "가산디지털",
+     "건대입구",
+     "김포공항",
+     "노원",
+     "독산",
+     "신대방(구로디지털역)",
+     "영등포",
+     "용산"
+    ],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
+  },
+  {
    "id": "앵그리버드3버드아일랜드를지켜라@kobis-20264944",
    "key": "앵그리버드3버드아일랜드를지켜라",
    "title": "앵그리버드 3: 버드 아일랜드를 지켜라!",
@@ -15656,14 +15685,37 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "가산디지털",
+     "가양",
+     "강동",
+     "건대입구",
+     "김포공항",
+     "노원",
+     "도곡",
+     "독산",
+     "서울대입구",
+     "수락산",
+     "수유",
+     "신대방(구로디지털역)",
+     "신도림",
+     "신림",
+     "에비뉴엘(명동)",
+     "영등포",
+     "용산",
+     "월드타워",
+     "은평(롯데몰)",
+     "중랑",
+     "청량리",
+     "홍대입구"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-01",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "겨울날들@kobis-20258188",
@@ -15807,6 +15859,9 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "가양",
+     "건대입구",
+     "김포공항",
      "월드타워"
     ],
     "megabox": [],
@@ -15815,7 +15870,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-16"
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "실연당한사람들을위한일곱시조찬모임@kobis-20240822",
@@ -15838,14 +15893,30 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "가산디지털",
+     "가양",
+     "건대입구",
+     "김포공항",
+     "노원",
+     "도곡",
+     "독산",
+     "서울대입구",
+     "신림",
+     "영등포",
+     "용산",
+     "월드타워",
+     "은평(롯데몰)",
+     "청량리",
+     "홍대입구"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-11-26",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "천사의알@kobis-20258714",
@@ -15898,14 +15969,20 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "김포공항",
+     "노원",
+     "월드타워",
+     "은평(롯데몰)",
+     "청량리"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-05",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2026-12-24",
+   "lastSeen": "2026-12-24"
   },
   {
    "id": "그랑프리오브유럽레이싱대소동@kobis-20264916",
