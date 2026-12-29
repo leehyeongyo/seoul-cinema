@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-27T23:40:37.787Z",
- "today": "2026-12-28",
+ "updatedAt": "2026-12-29T02:54:32.840Z",
+ "today": "2026-12-29",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -10,7 +10,7 @@
   "lotte": {
    "ok": true,
    "theaters": 22,
-   "showings": 903,
+   "showings": 793,
    "warning": null,
    "route": "direct"
   },
@@ -24,7 +24,7 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2122,
+   "movies": 2124,
    "lookups": 0
   }
  },
@@ -175,7 +175,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "옵세션@2026-09-02",
@@ -515,6 +515,7 @@
      "김포공항",
      "노원",
      "도곡",
+     "수락산",
      "수유",
      "신림",
      "에비뉴엘(명동)",
@@ -634,7 +635,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -1726,9 +1727,7 @@
     "lotte": [
      "건대입구",
      "김포공항",
-     "노원",
      "신림",
-     "영등포",
      "용산",
      "월드타워",
      "청량리",
@@ -1740,7 +1739,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "낮과밤은서로에게@2026-11-04",
@@ -5947,7 +5946,6 @@
      "건대입구",
      "수락산",
      "수유",
-     "월드타워",
      "중랑"
     ],
     "megabox": [
@@ -6064,7 +6062,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-11",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "헝거게임50번째추첨의날@kobis-20267121",
@@ -7783,7 +7781,6 @@
     "cgv": [],
     "lotte": [
      "건대입구",
-     "도곡",
      "신림",
      "월드타워"
     ],
@@ -7793,7 +7790,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7827,7 +7824,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "펭구와친구들얼음꽁꽁어드벤처@kobis-20268594",
@@ -7859,7 +7856,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "포킴스네남자의이야기@kobis-20250649",
@@ -8068,7 +8065,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "그로테스크@kobis-20268791",
@@ -11533,7 +11530,6 @@
     ],
     "lotte": [
      "가산디지털",
-     "가양",
      "강동",
      "건대입구",
      "김포공항",
@@ -11667,7 +11663,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -12489,7 +12485,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "fff2026필름게이트단편선1@2026-12-05",
@@ -13155,7 +13151,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "도시의앨리스@2026-12-09",
@@ -13359,11 +13355,7 @@
    "theaters": {
     "cgv": [],
     "lotte": [
-     "독산",
-     "수락산",
-     "용산",
-     "은평(롯데몰)",
-     "청량리"
+     "용산"
     ],
     "megabox": [
      "파주금촌"
@@ -13373,7 +13365,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "블루자이언트@2026-12-09",
@@ -13745,9 +13737,7 @@
      "건대입구",
      "김포공항",
      "독산",
-     "월드타워",
-     "은평(롯데몰)",
-     "청량리"
+     "월드타워"
     ],
     "megabox": [
      "강남",
@@ -13861,7 +13851,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -15055,7 +15045,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -15373,7 +15363,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "테이크아웃@2026-12-16",
@@ -15604,7 +15594,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "러브액츄얼리@2026-12-24",
@@ -15643,7 +15633,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "앵그리버드3버드아일랜드를지켜라@kobis-20264944",
@@ -15696,7 +15686,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "겨울날들@kobis-20258188",
@@ -15780,7 +15770,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "로맨틱컴퓨터@kobis-20265152",
@@ -15893,7 +15883,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "실연당한사람들을위한일곱시조찬모임@kobis-20240822",
@@ -15946,7 +15936,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "천사의알@kobis-20258714",
@@ -15979,7 +15969,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "오픈살롱시네마@2026-12-31",
@@ -16002,7 +15992,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "풍류일대@kobis-20246317",
@@ -16065,6 +16055,7 @@
      "도곡",
      "독산",
      "서울대입구",
+     "수락산",
      "수유",
      "신대방(구로디지털역)",
      "신도림",
@@ -16083,7 +16074,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "그랑프리오브유럽레이싱대소동@kobis-20264916",
@@ -16177,7 +16168,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "우리는외계인@kobis-20267708",
@@ -16299,7 +16290,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-28"
+   "lastSeen": "2026-12-29"
   },
   {
    "id": "역분사가족@kobis-20196101",
@@ -16569,6 +16560,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-14",
+   "lastSeen": null
+  },
+  {
+   "id": "최종악장울려라유포니엄전편@kobis-20269899",
+   "key": "최종악장울려라유포니엄전편",
+   "title": "최종악장 울려라! 유포니엄 전편",
+   "kind": "new",
+   "date": "2027-01-20",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20269899",
+    "title": "최종악장 울려라! 유포니엄 전편",
+    "titleEn": "Sound! Euphonium, The Final Movie Part 1",
+    "openDt": "2027-01-20",
+    "prdtYear": 2026,
+    "nation": "일본",
+    "genre": "애니메이션",
+    "director": "이시하라 타츠야, 오가와 타이치"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-29",
    "lastSeen": null
   },
   {
