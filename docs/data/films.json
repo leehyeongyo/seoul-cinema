@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-30T01:18:30.701Z",
- "today": "2026-12-30",
+ "updatedAt": "2026-12-31T00:59:54.240Z",
+ "today": "2026-12-31",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -10,7 +10,7 @@
   "lotte": {
    "ok": true,
    "theaters": 22,
-   "showings": 676,
+   "showings": 711,
    "warning": null,
    "route": "direct"
   },
@@ -24,7 +24,7 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2130,
+   "movies": 2149,
    "lookups": 1
   }
  },
@@ -175,7 +175,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "옵세션@2026-09-02",
@@ -510,6 +510,7 @@
     ],
     "lotte": [
      "가산디지털",
+     "가양",
      "건대입구",
      "김포공항",
      "노원",
@@ -634,7 +635,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -1732,7 +1733,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "낮과밤은서로에게@2026-11-04",
@@ -7782,7 +7783,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7816,7 +7817,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "펭구와친구들얼음꽁꽁어드벤처@kobis-20268594",
@@ -11522,6 +11523,7 @@
     ],
     "lotte": [
      "가산디지털",
+     "가양",
      "강동",
      "건대입구",
      "김포공항",
@@ -11529,7 +11531,6 @@
      "도곡",
      "독산",
      "서울대입구",
-     "수유",
      "신대방(구로디지털역)",
      "신도림",
      "신림",
@@ -11654,7 +11655,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -13356,7 +13357,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-05",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "블루자이언트@2026-12-09",
@@ -13842,7 +13843,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -15036,7 +15037,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -15354,7 +15355,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "테이크아웃@2026-12-16",
@@ -15585,7 +15586,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "러브액츄얼리@2026-12-24",
@@ -15609,11 +15610,13 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "건대입구",
      "김포공항",
      "노원",
      "독산",
      "영등포",
-     "용산"
+     "용산",
+     "월드타워"
     ],
     "megabox": [],
     "indie": []
@@ -15621,7 +15624,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "앵그리버드3버드아일랜드를지켜라@kobis-20264944",
@@ -15662,8 +15665,7 @@
      "월드타워",
      "은평(롯데몰)",
      "중랑",
-     "청량리",
-     "홍대입구"
+     "청량리"
     ],
     "megabox": [],
     "indie": []
@@ -15671,7 +15673,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "겨울날들@kobis-20258188",
@@ -15755,7 +15757,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "로맨틱컴퓨터@kobis-20265152",
@@ -15868,7 +15870,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "실연당한사람들을위한일곱시조찬모임@kobis-20240822",
@@ -15921,7 +15923,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "천사의알@kobis-20258714",
@@ -15954,7 +15956,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "오픈살롱시네마@2026-12-31",
@@ -15977,7 +15979,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "풍류일대@kobis-20246317",
@@ -16059,7 +16061,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "너의이름은@2027-01-04",
@@ -16083,7 +16085,10 @@
    "theaters": {
     "cgv": [],
     "lotte": [
-     "수락산"
+     "강동",
+     "건대입구",
+     "수락산",
+     "월드타워"
     ],
     "megabox": [],
     "indie": []
@@ -16091,7 +16096,71 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
+  },
+  {
+   "id": "오만과편견@2027-01-04",
+   "key": "오만과편견",
+   "title": "오만과 편견",
+   "kind": "re",
+   "date": "2027-01-04",
+   "dateSource": "schedule",
+   "approx": false,
+   "originalYear": 2005,
+   "kobis": {
+    "movieCd": "20060033",
+    "title": "오만과 편견",
+    "titleEn": "Pride & Prejudice, 2005",
+    "openDt": "2006-03-24",
+    "prdtYear": 2005,
+    "nation": "미국",
+    "genre": "멜로/로맨스",
+    "director": "조 라이트"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [
+     "월드타워"
+    ],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2026-12-31",
+   "lastSeen": "2026-12-31"
+  },
+  {
+   "id": "햄넷@2027-01-04",
+   "key": "햄넷",
+   "title": "햄넷",
+   "kind": "new",
+   "date": "2027-01-04",
+   "dateSource": "schedule",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20250365",
+    "title": "햄넷",
+    "titleEn": "HAMNET",
+    "openDt": "2026-02-25",
+    "prdtYear": 2024,
+    "nation": "미국",
+    "genre": "드라마",
+    "director": "클로이 자오"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [
+     "월드타워"
+    ],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2026-12-31",
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "그랑프리오브유럽레이싱대소동@kobis-20264916",
@@ -16177,7 +16246,9 @@
     "lotte": [
      "건대입구",
      "김포공항",
-     "월드타워"
+     "월드타워",
+     "은평(롯데몰)",
+     "청량리"
     ],
     "megabox": [],
     "indie": []
@@ -16185,7 +16256,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "우리는외계인@kobis-20267708",
@@ -16245,6 +16316,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-10",
+   "lastSeen": null
+  },
+  {
+   "id": "아이스트랩북극생존@kobis-20269792",
+   "key": "아이스트랩북극생존",
+   "title": "아이스 트랩: 북극 생존",
+   "kind": "new",
+   "date": "2027-01-07",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20269792",
+    "title": "아이스 트랩: 북극 생존",
+    "titleEn": "Ice Skater",
+    "openDt": "2027-01-07",
+    "prdtYear": 2026,
+    "nation": "핀란드",
+    "genre": "스릴러",
+    "director": ""
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2026-12-31",
    "lastSeen": null
   },
   {
@@ -16337,7 +16438,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-30"
+   "lastSeen": "2026-12-31"
   },
   {
    "id": "마침내성리@kobis-20269879",
