@@ -1,6 +1,6 @@
 {
- "updatedAt": "2026-12-31T00:59:54.240Z",
- "today": "2026-12-31",
+ "updatedAt": "2027-01-01T01:20:46.785Z",
+ "today": "2027-01-01",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -10,7 +10,7 @@
   "lotte": {
    "ok": true,
    "theaters": 22,
-   "showings": 711,
+   "showings": 1000,
    "warning": null,
    "route": "direct"
   },
@@ -24,7 +24,7 @@
   },
   "kobis": {
    "ok": true,
-   "movies": 2149,
+   "movies": 27,
    "lookups": 1
   }
  },
@@ -175,39 +175,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-31"
-  },
-  {
-   "id": "옵세션@2026-09-02",
-   "key": "옵세션",
-   "title": "옵세션",
-   "kind": "new",
-   "date": "2026-09-02",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20265146",
-    "title": "옵세션",
-    "titleEn": "Obsession",
-    "openDt": "2026-09-02",
-    "prdtYear": 2026,
-    "nation": "미국",
-    "genre": "공포(호러)",
-    "director": "커리 바커"
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [
-     "군자"
-    ],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": false,
-   "firstSeen": "2026-11-09",
-   "lastSeen": "2026-11-24"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "더드라마@2026-09-09",
@@ -635,7 +603,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -1733,7 +1701,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "낮과밤은서로에게@2026-11-04",
@@ -7783,7 +7751,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7817,7 +7785,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "펭구와친구들얼음꽁꽁어드벤처@kobis-20268594",
@@ -11655,7 +11623,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -13727,7 +13695,6 @@
     "lotte": [
      "강동",
      "건대입구",
-     "김포공항",
      "독산",
      "월드타워"
     ],
@@ -13843,7 +13810,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -15037,7 +15004,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -15355,7 +15322,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "테이크아웃@2026-12-16",
@@ -15586,7 +15553,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "러브액츄얼리@2026-12-24",
@@ -15624,7 +15591,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "앵그리버드3버드아일랜드를지켜라@kobis-20264944",
@@ -15673,67 +15640,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-31"
-  },
-  {
-   "id": "겨울날들@kobis-20258188",
-   "key": "겨울날들",
-   "title": "겨울날들",
-   "kind": "new",
-   "date": "2026-12-30",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20258188",
-    "title": "겨울날들",
-    "titleEn": "Winter Days",
-    "openDt": "2026-12-30",
-    "prdtYear": 2025,
-    "nation": "한국",
-    "genre": "드라마",
-    "director": "최승우"
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-14",
-   "lastSeen": null
-  },
-  {
-   "id": "그래도사랑해@kobis-20256407",
-   "key": "그래도사랑해",
-   "title": "그래도, 사랑해.",
-   "kind": "new",
-   "date": "2026-12-30",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20256407",
-    "title": "그래도, 사랑해.",
-    "titleEn": "All Is Well, I Love You.",
-    "openDt": "2026-12-30",
-    "prdtYear": 2025,
-    "nation": "한국",
-    "genre": "드라마",
-    "director": ""
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-09",
-   "lastSeen": null
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "랜드앤프리덤@2026-12-30",
@@ -15757,67 +15664,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-31"
-  },
-  {
-   "id": "로맨틱컴퓨터@kobis-20265152",
-   "key": "로맨틱컴퓨터",
-   "title": "로맨틱 컴퓨터",
-   "kind": "re",
-   "date": "2026-12-30",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": 1984,
-   "kobis": {
-    "movieCd": "20265152",
-    "title": "로맨틱 컴퓨터",
-    "titleEn": "Electric Dreams",
-    "openDt": "2026-12-30",
-    "prdtYear": 1984,
-    "nation": "미국",
-    "genre": "드라마",
-    "director": "스티브 배런"
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-23",
-   "lastSeen": null
-  },
-  {
-   "id": "미스터리택배@kobis-20269045",
-   "key": "미스터리택배",
-   "title": "미스터리 택배",
-   "kind": "new",
-   "date": "2026-12-30",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20269045",
-    "title": "미스터리 택배",
-    "titleEn": "The Mystery Package",
-    "openDt": "2026-12-30",
-    "prdtYear": 2026,
-    "nation": "노르웨이",
-    "genre": "다큐멘터리",
-    "director": ""
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-11-21",
-   "lastSeen": null
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "신병더무비군병원에귀신이산다@kobis-20267725",
@@ -15870,7 +15717,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-16",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "실연당한사람들을위한일곱시조찬모임@kobis-20240822",
@@ -15923,7 +15770,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "천사의알@kobis-20258714",
@@ -15956,7 +15803,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "오픈살롱시네마@2026-12-31",
@@ -15979,37 +15826,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-31"
-  },
-  {
-   "id": "풍류일대@kobis-20246317",
-   "key": "풍류일대",
-   "title": "풍류일대",
-   "kind": "new",
-   "date": "2026-12-31",
-   "dateSource": "kobis",
-   "approx": false,
-   "originalYear": null,
-   "kobis": {
-    "movieCd": "20246317",
-    "title": "풍류일대",
-    "titleEn": "Caught by the Tides",
-    "openDt": "2026-12-31",
-    "prdtYear": 2024,
-    "nation": "중국",
-    "genre": "드라마",
-    "director": "지아 장 커"
-   },
-   "theaters": {
-    "cgv": [],
-    "lotte": [],
-    "megabox": [],
-    "indie": []
-   },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-26",
-   "lastSeen": null
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "뽀로로극장판하늘도시대모험@kobis-20268205",
@@ -16061,7 +15878,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "너의이름은@2027-01-04",
@@ -16085,10 +15902,20 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "가산디지털",
      "강동",
      "건대입구",
+     "노원",
+     "독산",
+     "서울대입구",
      "수락산",
-     "월드타워"
+     "수유",
+     "영등포",
+     "용산",
+     "월드타워",
+     "은평(롯데몰)",
+     "중랑",
+     "청량리"
     ],
     "megabox": [],
     "indie": []
@@ -16096,7 +15923,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-30",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "오만과편견@2027-01-04",
@@ -16128,7 +15955,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-31",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "햄넷@2027-01-04",
@@ -16160,7 +15987,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-31",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "그랑프리오브유럽레이싱대소동@kobis-20264916",
@@ -16183,14 +16010,52 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "건대입구",
+     "수유",
+     "월드타워"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-11-26",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01"
+  },
+  {
+   "id": "대통령김대중@2027-01-06",
+   "key": "대통령김대중",
+   "title": "대통령 김대중",
+   "kind": "new",
+   "date": "2027-01-06",
+   "dateSource": "theater",
+   "approx": false,
+   "originalYear": null,
+   "kobis": {
+    "movieCd": "20244181",
+    "title": "대통령 김대중",
+    "titleEn": "President Kim Dae Jung",
+    "openDt": "2026-01-06",
+    "prdtYear": 2026,
+    "nation": "한국",
+    "genre": "다큐멘터리",
+    "director": "정성훈"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [
+     "건대입구",
+     "수유",
+     "월드타워"
+    ],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "모두의행복을위해@kobis-20266442",
@@ -16213,14 +16078,18 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "건대입구",
+     "수유",
+     "월드타워"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-07",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "와일드우드@kobis-20268761",
@@ -16246,6 +16115,7 @@
     "lotte": [
      "건대입구",
      "김포공항",
+     "수유",
      "월드타워",
      "은평(롯데몰)",
      "청량리"
@@ -16256,7 +16126,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "우리는외계인@kobis-20267708",
@@ -16309,14 +16179,16 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "수유"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-12-10",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "아이스트랩북극생존@kobis-20269792",
@@ -16438,7 +16310,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2026-12-31"
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "마침내성리@kobis-20269879",
@@ -16551,14 +16423,16 @@
    },
    "theaters": {
     "cgv": [],
-    "lotte": [],
+    "lotte": [
+     "월드타워"
+    ],
     "megabox": [],
     "indie": []
    },
-   "playing": false,
-   "scheduledOnly": true,
-   "firstSeen": "2026-11-30",
-   "lastSeen": null
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2027-01-01",
+   "lastSeen": "2027-01-01"
   },
   {
    "id": "쥬만지오픈월드@kobis-20265939",
@@ -16888,6 +16762,36 @@
    "playing": false,
    "scheduledOnly": true,
    "firstSeen": "2026-12-17",
+   "lastSeen": null
+  },
+  {
+   "id": "소리굴다리@kobis-20234715",
+   "key": "소리굴다리",
+   "title": "소리굴다리",
+   "kind": "re",
+   "date": "2027-01-27",
+   "dateSource": "kobis",
+   "approx": false,
+   "originalYear": 2023,
+   "kobis": {
+    "movieCd": "20234715",
+    "title": "소리굴다리",
+    "titleEn": "Sorigouldari: The Sound Underpass",
+    "openDt": "2027-01-27",
+    "prdtYear": 2023,
+    "nation": "한국",
+    "genre": "다큐멘터리",
+    "director": "구파수 륜호이"
+   },
+   "theaters": {
+    "cgv": [],
+    "lotte": [],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": false,
+   "scheduledOnly": true,
+   "firstSeen": "2027-01-01",
    "lastSeen": null
   }
  ]
