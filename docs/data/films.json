@@ -1,6 +1,6 @@
 {
- "updatedAt": "2027-01-01T01:20:46.785Z",
- "today": "2027-01-01",
+ "updatedAt": "2027-01-02T01:10:55.289Z",
+ "today": "2027-01-02",
  "startedOn": "2026-11-09",
  "status": {
   "cgv": {
@@ -10,7 +10,7 @@
   "lotte": {
    "ok": true,
    "theaters": 22,
-   "showings": 1000,
+   "showings": 1176,
    "warning": null,
    "route": "direct"
   },
@@ -175,7 +175,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "더드라마@2026-09-09",
@@ -603,7 +603,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "부활남더레드@2026-09-30",
@@ -1698,7 +1698,7 @@
     "megabox": [],
     "indie": []
    },
-   "playing": true,
+   "playing": false,
    "scheduledOnly": false,
    "firstSeen": "2026-11-09",
    "lastSeen": "2027-01-01"
@@ -7751,7 +7751,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "인간초거대알고리즘더무비@kobis-20263866",
@@ -7785,7 +7785,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-18",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "펭구와친구들얼음꽁꽁어드벤처@kobis-20268594",
@@ -11623,7 +11623,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-11-21",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "서울의밤@kobis-20267390",
@@ -13695,6 +13695,7 @@
     "lotte": [
      "강동",
      "건대입구",
+     "김포공항",
      "독산",
      "월드타워"
     ],
@@ -13810,7 +13811,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "존노이마이어호두까기인형@2026-12-09",
@@ -15004,7 +15005,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "마우스@kobis-20265201",
@@ -15322,7 +15323,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-09",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "테이크아웃@2026-12-16",
@@ -15553,7 +15554,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-03",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "러브액츄얼리@2026-12-24",
@@ -15591,7 +15592,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "앵그리버드3버드아일랜드를지켜라@kobis-20264944",
@@ -15640,7 +15641,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "랜드앤프리덤@2026-12-30",
@@ -15664,7 +15665,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "신병더무비군병원에귀신이산다@kobis-20267725",
@@ -15717,7 +15718,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-16",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "실연당한사람들을위한일곱시조찬모임@kobis-20240822",
@@ -15770,7 +15771,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "천사의알@kobis-20258714",
@@ -15803,7 +15804,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-26",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "오픈살롱시네마@2026-12-31",
@@ -15826,7 +15827,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "뽀로로극장판하늘도시대모험@kobis-20268205",
@@ -15878,7 +15879,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-24",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "너의이름은@2027-01-04",
@@ -15903,13 +15904,16 @@
     "cgv": [],
     "lotte": [
      "가산디지털",
+     "가양",
      "강동",
      "건대입구",
+     "김포공항",
      "노원",
      "독산",
      "서울대입구",
      "수락산",
      "수유",
+     "신림",
      "영등포",
      "용산",
      "월드타워",
@@ -15923,7 +15927,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-30",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "오만과편견@2027-01-04",
@@ -15955,7 +15959,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "햄넷@2027-01-04",
@@ -15987,7 +15991,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-31",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "그랑프리오브유럽레이싱대소동@kobis-20264916",
@@ -16011,9 +16015,14 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "강동",
      "건대입구",
+     "김포공항",
+     "도곡",
      "수유",
-     "월드타워"
+     "신도림",
+     "월드타워",
+     "중랑"
     ],
     "megabox": [],
     "indie": []
@@ -16021,7 +16030,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "대통령김대중@2027-01-06",
@@ -16045,9 +16054,16 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "강동",
      "건대입구",
+     "김포공항",
+     "도곡",
+     "서울대입구",
      "수유",
-     "월드타워"
+     "신도림",
+     "신림",
+     "월드타워",
+     "중랑"
     ],
     "megabox": [],
     "indie": []
@@ -16055,7 +16071,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "모두의행복을위해@kobis-20266442",
@@ -16079,9 +16095,16 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "강동",
      "건대입구",
+     "김포공항",
+     "도곡",
+     "서울대입구",
      "수유",
-     "월드타워"
+     "신도림",
+     "신림",
+     "월드타워",
+     "중랑"
     ],
     "megabox": [],
     "indie": []
@@ -16089,7 +16112,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "와일드우드@kobis-20268761",
@@ -16113,11 +16136,17 @@
    "theaters": {
     "cgv": [],
     "lotte": [
+     "강동",
      "건대입구",
      "김포공항",
+     "도곡",
+     "서울대입구",
      "수유",
+     "신도림",
+     "신림",
      "월드타워",
      "은평(롯데몰)",
+     "중랑",
      "청량리"
     ],
     "megabox": [],
@@ -16126,7 +16155,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "우리는외계인@kobis-20267708",
@@ -16188,7 +16217,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "아이스트랩북극생존@kobis-20269792",
@@ -16219,6 +16248,30 @@
    "scheduledOnly": true,
    "firstSeen": "2026-12-31",
    "lastSeen": null
+  },
+  {
+   "id": "hololiverecordsmusicstage2027@2027-01-09",
+   "key": "hololiverecordsmusicstage2027",
+   "title": "hololive RECORDS MUSIC STAGE 2027",
+   "kind": "new",
+   "date": "2027-01-09",
+   "dateSource": "theater",
+   "approx": false,
+   "originalYear": null,
+   "kobis": null,
+   "theaters": {
+    "cgv": [],
+    "lotte": [
+     "건대입구",
+     "월드타워"
+    ],
+    "megabox": [],
+    "indie": []
+   },
+   "playing": true,
+   "scheduledOnly": false,
+   "firstSeen": "2027-01-02",
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "피화@kobis-20261010",
@@ -16302,7 +16355,7 @@
    "theaters": {
     "cgv": [],
     "lotte": [
-     "월드타워"
+     "영등포"
     ],
     "megabox": [],
     "indie": []
@@ -16310,7 +16363,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2026-12-25",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "마침내성리@kobis-20269879",
@@ -16432,7 +16485,7 @@
    "playing": true,
    "scheduledOnly": false,
    "firstSeen": "2027-01-01",
-   "lastSeen": "2027-01-01"
+   "lastSeen": "2027-01-02"
   },
   {
    "id": "쥬만지오픈월드@kobis-20265939",
